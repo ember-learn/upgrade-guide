@@ -5,7 +5,7 @@ import { a11yAudit } from 'ember-a11y-testing/test-support';
 
 // When a new version is added, update these numbers
 const LATEST_DELTAS = {
-  version: '7.3',
+  version: '7.4',
   emberNewFeatures: 58,
   emberDeprecations: 36,
   emberDataNewFeatures: 21,
